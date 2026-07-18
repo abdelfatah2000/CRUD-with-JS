@@ -1,0 +1,29 @@
+.category-badge {
+  top: 15px;
+  left: 15px;
+  background: rgba(255, 255, 255, 0.75) !important;
+  backdrop-filter: blur(8px);
+  color: #1e293b;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 6px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.card {
+  overflow: hidden;
+  border-radius: 0.75rem;
+}
+
+.product-description {
+  display: -webkit-box;
+  overflow: hidden;
+  line-height: 1.5;
+}
+.visual-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #94a3b8 !important;
+}

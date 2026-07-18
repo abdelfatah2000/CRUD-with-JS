@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container py-5">
+      <h2 class="text-center mb-5">Product Management System</h2>
+      <div class="w-75 mx-auto">
+
+        <input type="hidden" id="productId"/>
+
+        <div class="form-floating mb-3">
+          <input
+            type="text"
+            class="form-control"
+            id="productTitle"
+            placeholder="Product Title"
+          />
+          <label for="productTitle">Product Title</label>
+          <div class="invalid-feedback">Please enter a product title</div>
+        </div>
+
+        <div class="form-floating mb-3">
+          <input
+            type="number"
+            class="form-control"
+            id="productPrice"
+            placeholder="Product Price"
+          />
+          <label for="productPrice">Product Price</label>
+          <div class="invalid-feedback">Please enter a product price</div>
+        </div>
+
+        <div class="form-floating mb-3">
+          <input
+            type="text"
+            class="form-control"
+            id="productDesc"
+            placeholder="Product Description"
+          />
+          <label for="productDesc">Product Description</label>
+          <div class="invalid-feedback">Please enter a product description</div>
+        </div>
+
+        <div class="form-floating mb-3">
+          <input
+            type="text"
+            list="categoriesList"
+            class="form-control"
+            id="productCategory"
+            placeholder="Product Category"
+          />
+          <label for="productCategory">Product Category</label>
+          <div class="invalid-feedback">Please enter a product category</div>
+          <datalist id="categoriesList">
+            <option value="TV"></option>
+            <option value="Mobile"></option>
+            <option value="Laptop"></option>
+            <option value="Console"></option>
+          </datalist>
+        </div>
+
+        <div class="form-floating">
+          <input
+            type="file"
+            class="form-control"
+            id="productImg"
+            placeholder="Product Image"
+          />
+          <label for="productImg">Product Image</label>
+          <div class="invalid-feedback">Please upload a product image</div>
+        </div>
+        <button
+          class="btn btn-primary d-block ms-auto mt-3 fs-5 py-2 px-3"
+          id="addBtn"
+          onclick="addProduct()"
+        >
+          Add Product
+        </button>
+        <button
+          class="btn btn-warning d-none ms-auto mt-3 fs-5 py-2 px-3"
+          id="editBtn"
+          onclick="updateProduct()"
+        >
+          Update Product
+        </button>
+      </div>
+
+      <div id="productList" class="mt-5 row">
+
+      </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
